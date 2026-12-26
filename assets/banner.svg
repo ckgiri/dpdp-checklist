@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="DPDP Checklist. India's data protection law in plain English." font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+<rect width="1200" height="360" rx="16" fill="#5b2333"/>
+<text x="60" y="140" font-size="56" font-weight="700" fill="#fff">DPDP</text><text x="60" y="204" font-size="56" font-weight="700" fill="#fff">Checklist</text>
+<text x="60" y="258" font-size="23" fill="#f3d3cf">India's data protection law in plain English</text>
+<rect x="640" y="56" width="500" height="48" rx="10" fill="#7a3547"/><path d="M655.6521739130435 80.0l6.782608695652174 6.782608695652174 12.521739130434781-14.08695652173913" fill="none" stroke="#ffb59e" stroke-width="3.652173913043478" stroke-linecap="round" stroke-linejoin="round"/><text x="689.0434782608695" y="87.7" font-size="22" fill="#fff">You know what you keep</text>
+<rect x="640" y="116" width="500" height="48" rx="10" fill="#7a3547"/><path d="M655.6521739130435 140.0l6.782608695652174 6.782608695652174 12.521739130434781-14.08695652173913" fill="none" stroke="#ffb59e" stroke-width="3.652173913043478" stroke-linecap="round" stroke-linejoin="round"/><text x="689.0434782608695" y="147.7" font-size="22" fill="#fff">People said yes</text>
+<rect x="640" y="176" width="500" height="48" rx="10" fill="#7a3547"/><path d="M655.6521739130435 200.0l6.782608695652174 6.782608695652174 12.521739130434781-14.08695652173913" fill="none" stroke="#ffb59e" stroke-width="3.652173913043478" stroke-linecap="round" stroke-linejoin="round"/><text x="689.0434782608695" y="207.7" font-size="22" fill="#fff">Stopping is easy</text>
+<rect x="640" y="236" width="500" height="48" rx="10" fill="#ffd36b"/><rect x="655.6521739130435" y="251.65217391304347" width="16.695652173913043" height="16.695652173913043" rx="3.1304347826086953" fill="none" stroke="#3b2c00" stroke-width="2.608695652173913"/><text x="689.0434782608695" y="267.7" font-size="22" fill="#3b2c00" font-weight="600">Old data is deleted</text>
+<text x="640" y="320" font-size="18" fill="#f3d3cf">The one people forget</text>
+</svg>

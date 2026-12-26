@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+<rect width="1280" height="640" fill="#5b2333"/>
+<g font-size="96" font-weight="700" letter-spacing="-2" fill="#fff"><text x="80" y="236">DPDP</text><text x="80" y="336">Checklist</text></g>
+<g font-size="32" fill="#f3d3cf"><text x="82" y="412">India's data protection law</text><text x="82" y="454">in plain English</text></g>
+<text x="82" y="560" font-size="26" fill="#ffd36b">github.com/ckgiri/dpdp-checklist</text>
+<rect x="680" y="100" width="520" height="92" rx="10" fill="#7a3547"/><path d="M710.0 146.0l13.0 13.0 24.0-27.0" fill="none" stroke="#ffb59e" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round"/><text x="774.0" y="157.2" font-size="32" fill="#fff">You know what you keep</text>
+<rect x="680" y="212" width="520" height="92" rx="10" fill="#7a3547"/><path d="M710.0 258.0l13.0 13.0 24.0-27.0" fill="none" stroke="#ffb59e" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round"/><text x="774.0" y="269.2" font-size="32" fill="#fff">People said yes</text>
+<rect x="680" y="324" width="520" height="92" rx="10" fill="#7a3547"/><path d="M710.0 370.0l13.0 13.0 24.0-27.0" fill="none" stroke="#ffb59e" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round"/><text x="774.0" y="381.2" font-size="32" fill="#fff">Stopping is easy</text>
+<rect x="680" y="436" width="520" height="92" rx="10" fill="#ffd36b"/><rect x="710.0" y="466.0" width="32.0" height="32.0" rx="6.0" fill="none" stroke="#3b2c00" stroke-width="5.0"/><text x="774.0" y="493.2" font-size="32" fill="#3b2c00" font-weight="600">Old data is deleted</text>
+</svg>
