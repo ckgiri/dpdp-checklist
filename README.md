@@ -269,6 +269,8 @@ Yes, to people who agreed. Ask clearly, and make it easy to stop. India also has
 
 The Act does not mention cookies. If a cookie helps you recognize a person, it can be personal data, and then you need a valid reason such as consent.
 
+If you need a banner, a web developer can add [DPDP.js](https://github.com/dpdpjs/dpdp.js). It is free, by the author of this checklist, and keeps the record on your own server. You can [try it here](https://dpdpjs.github.io/dpdp.js/). No banner makes you compliant by itself.
+
 ### What about data on paper?
 
 It is covered once you scan it or type it into a computer (S 3).
@@ -316,6 +318,7 @@ Give this page a star, so you can find it again and others can find it too. Did 
 ## More free guides
 
 - [Awesome DPDP](https://github.com/ckgiri/awesome-dpdp): laws, guides, courses and tools in one list
+- [DPDP.js](https://github.com/dpdpjs/dpdp.js): a free consent banner for your website
 - [SaaS Launch Checklist](https://github.com/ckgiri/saas-launch-checklist): what to check before you launch a software product
 
 ## License
